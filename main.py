@@ -9,8 +9,8 @@ from pathlib import Path
 
 ENTRY = (
     "I give it a 60% chance that by the end of 2027, an AI agent will hold "
-    "and spend Bitcoin on its own, settling over $1 million without any "
-    "human signing a transaction."
+    "and spend Bitcoin on its own, moving over $1 million in a year without "
+    "any human signing a transaction."
 )
 
 
